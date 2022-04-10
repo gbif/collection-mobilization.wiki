@@ -1,0 +1,48 @@
+Following the task structure and subjected to change.
+
+1. **Find out if the information is complete and up to date**:
+
+- [ ] Check the homepage if available or google the institution name in the country. Check if all collections for that institution are represented in GRSciColl.
+
+  1. GBIF data publisher and GRSciColl insitition appear as the same organization but at different levels
+     ➡︎ Don't need to update unless the instituion asks[.](https://gbif.slack.com/archives/C03A5HAS716/p1648709393672099?thread_ts=1648709313.537889&cid=C03A5HAS716)
+
+  2. Fuzzy match tagged a different GBIF data publisher
+     ➡︎ comment that the institution doesn’t have any registered publisher (and not put the “registered publisher” label)[.](https://gbif.slack.com/archives/C03A5HAS716/p1648805339356069)
+
+  3. Fuzzy match tagged more than one GBIF data publishers
+     ➡︎ No need to split the GRSciColl institution to match GBIF data publisher unless the instition asks. Update the GRSciColl entry to include information from both data publishers. Make sure occurrence records are properly linked[.](https://gbif.slack.com/archives/C03A5HAS716/p1649145879718409?thread_ts=1649144962.788739&cid=C03A5HAS716) See 1.vi and [How to link](link_occurrences).
+  4. After adding a GRSciColl institution, or encourtered an institution entry missing on github
+     ➡︎ Use the Registry link and create a github issue (currently via @ManonGros)
+  5. An insitution entry appears to be a collection
+     ➡︎ Use "⠇More → Conver to collection" and assign it to the hosting insitution by editing collection information[.](https://gbif.slack.com/archives/C03A5HAS716/p1649405857756759)
+
+- [ ] Add missing collections/information to the institution on GRSciColl directly in the registry. If some collections are digitized, put the information in the GRSciColl `Notes` field.
+
+  6. Collection datasets from different GBIF data publishers under an GRSciColl institution
+     ➡︎ Create corresponding collections under the (updated) GRSciColl institution[.](https://gbif.slack.com/archives/C03A5HAS716/p1649146259915159?thread_ts=1649144962.788739&cid=C03A5HAS716)
+  
+  7. Collections seem exist but is unclear what the Collection Code should be
+     ➡︎ If there is only one, it's okay to use *Institution Code*
+     ➡︎ If there are more than one, it's okay to invent for temporary use until further communication with the institution.
+  
+  8. In general, *merging* is better than *deleting* as it preserves the change of entity relationship[.](https://gbif.slack.com/archives/C03A5HAS716/p1649406015700349?thread_ts=1649405895.395959&cid=C03A5HAS716)
+  9. The link between datasets and collections can be made at the record level (based on the collection and institution codes, and identifiers). As a result, one (big) dataset can refer to many (smaller) collections, and several publishers can publish specimens from the same collection[.](https://gbif.slack.com/archives/C03A5HAS716/p1649407097026249)
+
+2. **Check if the data is also in GBIF**:
+
+- [ ] If there are GBIF occurrence records linked, check from which dataset/publisher they come (add comments to the issue).
+  - Is the institution a registered publisher?
+  - Or do the records come from a third party publisher?
+  - Are all the collections in GRSciColl also in GBIF? 
+- [ ] If no record is linked to GRSciColl, look for the institution name on the GBIF list of publishers (add comments to the issue).
+  - Is there any corresponding publisher?
+  - Have they published any data?
+- [ ] If data has been published on GBIF but isn’t linked to GRSciColl, notify Marie (tag ManonGros), she can link the data.
+- [ ] Translate outcome of your checks into labels. See guidelines here: https://github.com/gbif/collection-mobilization#readme
+  - `registered publisher`: if the institution is registered on GBIF.
+  - `some specimens in GBIF`: the institution (or a third party) has already published some of the institution's specimens on GBIF.
+  - `collection missing from GBIF`: if some of the collections aren't available on GBIF yet[.](https://gbif.slack.com/archives/C03A5HAS716/p1649149080340409)
+  - `digitized specimens missing from GBIF` : some of the digitized specimen aren't available on GBIF[.](https://gbif.slack.com/archives/C03A5HAS716/p1648715754343859)
+  - `outside of GBIF scope`:  has only collections that wouldn't fit in GBIF (like geology or archeology collections), or  does not have species collections[.](https://gbif.slack.com/archives/C03A5HAS716/p1648795993749469)
+  - `pending collection verification` label if initial search shows no indication of collection curation.
