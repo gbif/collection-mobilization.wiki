@@ -5,25 +5,33 @@ Following the task structure and subjected to change.
 - [ ] Check the homepage if available or google the institution name in the country. Check if all collections for that institution are represented in GRSciColl.
 
   1. GBIF data publisher and GRSciColl insitition appear as the same organization but at different levels
+
      ➡︎ Don't need to update unless the instituion asks[.](https://gbif.slack.com/archives/C03A5HAS716/p1648709393672099?thread_ts=1648709313.537889&cid=C03A5HAS716)
 
   2. Fuzzy match tagged a different GBIF data publisher
+
      ➡︎ comment that the institution doesn’t have any registered publisher (and not put the “registered publisher” label)[.](https://gbif.slack.com/archives/C03A5HAS716/p1648805339356069)
 
   3. Fuzzy match tagged more than one GBIF data publishers
+
      ➡︎ No need to split the GRSciColl institution to match GBIF data publisher unless the instition asks. Update the GRSciColl entry to include information from both data publishers. Make sure occurrence records are properly linked[.](https://gbif.slack.com/archives/C03A5HAS716/p1649145879718409?thread_ts=1649144962.788739&cid=C03A5HAS716) See 1.vi and [How to link](link_occurrences).
   4. After adding a GRSciColl institution, or encourtered an institution entry missing on github
+
      ➡︎ Use the Registry link and create a github issue (currently via @ManonGros)
   5. An insitution entry appears to be a collection
+
      ➡︎ Use "⠇More → Conver to collection" and assign it to the hosting insitution by editing collection information[.](https://gbif.slack.com/archives/C03A5HAS716/p1649405857756759)
 
 - [ ] Add missing collections/information to the institution on GRSciColl directly in the registry. If some collections are digitized, put the information in the GRSciColl `Notes` field.
 
   6. Collection datasets from different GBIF data publishers under an GRSciColl institution
+
      ➡︎ Create corresponding collections under the (updated) GRSciColl institution[.](https://gbif.slack.com/archives/C03A5HAS716/p1649146259915159?thread_ts=1649144962.788739&cid=C03A5HAS716)
   
   7. Collections seem exist but is unclear what the Collection Code should be
+
      ➡︎ If there is only one, it's okay to use *Institution Code*
+
      ➡︎ If there are more than one, it's okay to invent for temporary use until further communication with the institution.
   
   8. In general, *merging* is better than *deleting* as it preserves the change of entity relationship[.](https://gbif.slack.com/archives/C03A5HAS716/p1649406015700349?thread_ts=1649405895.395959&cid=C03A5HAS716)
