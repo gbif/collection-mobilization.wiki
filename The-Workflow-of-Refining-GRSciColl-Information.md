@@ -14,7 +14,7 @@ Following the task structure and subjected to change.
 
   3. Fuzzy match tagged more than one GBIF data publishers
 
-     ➡︎ No need to split the GRSciColl institution to match GBIF data publisher unless the instition asks. Update the GRSciColl entry to include information from both data publishers. Make sure occurrence records are properly linked[.](https://gbif.slack.com/archives/C03A5HAS716/p1649145879718409?thread_ts=1649144962.788739&cid=C03A5HAS716) See 1.vi and [How to link](link_occurrences).
+     ➡︎ No need to split the GRSciColl institution to match GBIF data publisher unless the instition asks. Update the GRSciColl entry to include information from both data publishers. Make sure occurrence records are properly linked[.](https://gbif.slack.com/archives/C03A5HAS716/p1649145879718409?thread_ts=1649144962.788739&cid=C03A5HAS716) See 1.vi and [How to link](https://github.com/gbif/collection-mobilization/wiki/How-to-Link-Occurrences-records-or-datasets-to-GRSciColl-entries%3F-Or-vise-versa).
   4. After adding a GRSciColl institution, or encourtered an institution entry missing on github
 
      ➡︎ Use the Registry link and create a github issue (currently via @ManonGros)
