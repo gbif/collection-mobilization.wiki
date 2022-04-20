@@ -43,3 +43,17 @@ Note that GBIF administrators can add default values to datasets. In this case, 
 
 ### Linking occurrences to GRSciColl from the API-savvy GRSciColl mediator/editor side: `occurrenceMapping`
 
+The [GRSciColl API](https://www.gbif.org/developer/registry#collections) will allow you to access and add `occurrenceMapping`. This is a way to formally link occurrences in a dataset to a GRSciColl collection and/or institution.
+
+* When you create a mapping, you can decide to map all the occurrences of a given dataset to a GRSciColl entry or a subset based on the collection and institution codes associated with the occurrences.
+* You can add as many mappings as necessary to a GRSciColl entry: an entry can be mapped with occurrences from several dataset.
+
+Here is an example of a mapped dataset to a collection:
+* The collection concerned: https://www.gbif.org/grscicoll/collection/dbc640f7-0584-4a31-8e90-5eaea7cf0956
+* The mapping information of the collection can be accessed via the API: https://api.gbif.org/v1/grscicoll/collection/7cd4211d-6944-49f4-86b6-1c9123e8c55b/occurrenceMapping.
+    * In this case, all the occurrences associated with the dataset https://www.gbif.org/dataset/b5cdf587-3342-48ec-9130-ba1281d7166f are mapped to the collection.
+    * You can see that because there is no `code` in the mapping, the `occurrenceMapping` posted with the API was ```{
+    "datasetKey": "71d0dff0-f762-11e1-a439-00145eb45e9a"
+  }```
+* What the lookup service returns when querying for the datasetKey combined with the collection and institution codes: https://api.gbif.org/v1/grscicoll/lookup?institutionCode=MNHN&collectionCode=IK&datasetKey=b5cdf587-3342-48ec-9130-ba1281d7166f
+* An example of occurrence linked as the result of the mapping: https://www.gbif.org/occurrence/3497363492 the match is exact although no collection identifier is provided because of the mapping.
