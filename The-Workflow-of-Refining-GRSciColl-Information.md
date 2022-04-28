@@ -48,9 +48,11 @@ Following the task structure and subjected to change.
   - Have they published any data?
 - [ ] If data has been published on GBIF but isn’t linked to GRSciColl, notify Marie (tag ManonGros), she can link the data.
 - [ ] Translate outcome of your checks into labels. See guidelines here: https://github.com/gbif/collection-mobilization#readme
-  - `registered publisher`: if the institution is registered on GBIF.
-  - `some specimens in GBIF`: the institution (or a third party) has already published some of the institution's specimens on GBIF.
-  - `collection missing from GBIF`: if some of the collections aren't available on GBIF yet[.](https://gbif.slack.com/archives/C03A5HAS716/p1649149080340409)
-  - `digitized specimens missing from GBIF` : some of the digitized specimen aren't available on GBIF[.](https://gbif.slack.com/archives/C03A5HAS716/p1648715754343859)
-  - `outside of GBIF scope`:  has only collections that wouldn't fit in GBIF (like geology or archeology collections), or  does not have species collections[.](https://gbif.slack.com/archives/C03A5HAS716/p1648795993749469)
-  - `pending collection verification` label if initial search shows no indication of collection curation.
+    * Add the `registered publisher` label if the institution is registered on GBIF.
+    * Add the `some specimens in GBIF` label if the institution (or a third party) has already published some of the institution's specimens on GBIF.
+        * Add the `published by third party` label if the institution has datasets that published by a third party.
+    * Add the `outside of GBIF scope` label if the institution has only collections that wouldn't fit in GBIF (like geology or archeology collections)
+    * Add the `pending collection verification` label if initial search shows no indication of collection curation.
+    * Add the `collection missing from GBIF` label if some of the collections aren't available on GBIF yet.
+    * Add the `some digitised specimens-metadata missing from GBIF` label if the institution has somthing almost like occurrences     (scientific name, location, date) available like a database or online inventory for their specimens.
+        * Add the `media available` label if the institutions has specimen-related media or is in the process of getting media (e.g. capturing images).
