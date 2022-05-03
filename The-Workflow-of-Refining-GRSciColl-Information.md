@@ -1,4 +1,4 @@
-The following the task structure are subjected to change.
+The text here follows the task structure of each issue.
 1. **Find out if the information is complete and up to date**:
 
 - [ ] Check the homepage if available or google the institution name in the country. Check if all collections for that institution are represented in GRSciColl.
