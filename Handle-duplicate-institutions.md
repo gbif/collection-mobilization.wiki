@@ -5,7 +5,7 @@ For example these two issues/institutions:
 * https://github.com/gbif/collection-mobilization/issues/1347
 
 1. On GitHub, link the two issues by pasting the URL of one issue in the related issue.
-2. Check if the two entries or correspond to two different institutions:
+2. Check if the two entries are correspond to two different institutions:
     * If the institutions have different addresses, they could be different campuses from the same institutions. Some university consider that each campus is its own institution. In that case, add the campus "name" or city to the name of the institution and leave them separate.
     * If the institutions have the same name, code and address, they are most likely real duplicates that should be merged.
     * If the institutions have the same name and address but different code. There could be several possibility:
