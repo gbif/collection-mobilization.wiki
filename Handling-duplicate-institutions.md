@@ -8,8 +8,8 @@ For example these two issues/institutions:
 2. Check if the two entries are correspond to two different institutions:
     * If the institutions have different addresses, they could be different campuses from the same institutions. Some university consider that each campus is its own institution. In that case, add the campus "name" or city to the name of the institution and leave them separate.
     * If the institutions have the same name, code and address, they are most likely real duplicates that should be merged.
-    * If the institutions have the same name and address but different code. There could be several possibility:
-        * They might correspond to different "sub-institutions" like a herbarium and a museum. If this is the case, you can update the title of the institutions to reflect that and leave them separate.
+    * If the institutions have the same name and address but different code. There could be several possibilities:
+        * They might correspond to different "sub-institutions" like a herbarium and a museum, or two separate departments within the same faculty. If these "sub-institutions" reply to external requests and manage (or digitise) their collection separately (i.e. don't coordinate with each other), then better leave them as separate institution entries in GRSciColl. In this case, the institution names should be updated to reflect the difference of the "sub-institutions" as unique entities, e.g. "Zoological Department, Sofia university", "Botanical Department, Sofia university."
         * They might correspond to two "collections". This is often the case on Index Herbarium where different collections are registered with different codes but under the same institution name. If this is the case, the entries should be merged.
         * One of the codes might be deprecated. If this is the case, you will often have one of the institutions showing as `inactive` on GRSciColl. In this case, the institutions should be merged.
 3. Merge institutions that need to be merged.
