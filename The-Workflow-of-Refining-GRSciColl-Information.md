@@ -3,7 +3,7 @@ The text here follows the task structure of each issue.
 
 - [ ] Check the homepage if available or google the institution name in the country. Check if all collections for that institution are represented in GRSciColl.
 
-  1. GBIF data publisher and GRSciColl insitition appear as the same organization but at different levels
+  1. GBIF data publisher and GRSciColl institution appear as the same organization but at different levels
 
      ➡︎ Don't need to update unless the instituion asks[.](https://gbif.slack.com/archives/C03A5HAS716/p1648709393672099?thread_ts=1648709313.537889&cid=C03A5HAS716)
 
