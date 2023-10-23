@@ -57,3 +57,5 @@ Here is an example of a mapped dataset to a collection:
   }```
 * What the lookup service returns when querying for the datasetKey combined with the collection and institution codes: https://api.gbif.org/v1/grscicoll/lookup?institutionCode=MNHN&collectionCode=IK&datasetKey=b5cdf587-3342-48ec-9130-ba1281d7166f
 * An example of occurrence linked as the result of the mapping: https://www.gbif.org/occurrence/3497363492 the match is exact although no collection identifier is provided because of the mapping.
+
+See an example of how to use the API to generate occurrence mapping in python here: https://github.com/ManonGros/Small-scripts-using-GBIF-API/blob/master/map_occ_to_grscicoll.ipynb
