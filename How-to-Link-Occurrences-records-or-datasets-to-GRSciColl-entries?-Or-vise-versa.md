@@ -48,7 +48,7 @@ The [GRSciColl API](https://www.gbif.org/developer/registry#collections) will al
 * When you create a mapping, you can decide to map all the occurrences of a given dataset to a GRSciColl entry or a subset based on the collection and institution codes associated with the occurrences.
 * You can add as many mappings as necessary to a GRSciColl entry: an entry can be mapped with occurrences from several dataset.
 
-### II.A) Linking occurrences to institutions
+### A) Linking occurrences to institutions
 
 #### 1)Example of several datasets mapped to an institution:
 * The institution concerned: https://www.gbif.org/grscicoll/institution/241f1116-604b-4815-a615-5375ba9fc9ef
@@ -63,7 +63,7 @@ The [GRSciColl API](https://www.gbif.org/developer/registry#collections) will al
 * An example of occurrence linked as the result of the mapping: https://www.gbif.org/occurrence/3412613301 the match is exact (because of the mapping) although the lookup service when querying for the institution code `IBER` matches a different institution: https://api.gbif.org/v1/grscicoll/lookup?institutionCode=IBER.
 
 
-### II.B. Linking occurrences to collections
+### B. Linking occurrences to collections
 
 #### 1) Mapping an entire dataset:
 * The collection concerned: https://www.gbif.org/grscicoll/collection/dbc640f7-0584-4a31-8e90-5eaea7cf0956
