@@ -5,7 +5,7 @@ The text here follows the task structure of each issue.
 
   1. GBIF data publisher and GRSciColl institution are **the same**
 
-     ➡︎ Consider adding the GBIF data publisher page as a master source for the GRSciColl institution by adding its UUID. See an example [here](https://registry.gbif.org/institution/3e2c3303-f852-4ea4-9699-2134157bf6fc/master-source).  (**NOTE**: the fields _Name, Description, Code, Active, Homepage, Phone, email, Latitude, Longitude, Logo URL_ and _Physical address_ will be taken from the master record and won't be editable anymore)
+     ➡︎ Consider adding the GBIF data publisher page as a master source for the GRSciColl institution by adding its UUID. See an example [here](https://registry.gbif.org/institution/3e2c3303-f852-4ea4-9699-2134157bf6fc/master-source).  (**NOTE**: the fields _Name, Description, Active, Homepage, Phone, email, Latitude, Longitude, Logo URL_ and _Physical address_ will be taken from the master record and won't be editable anymore)
 
   1. GBIF data publisher and GRSciColl institution appear as the **same organization but at different levels**
 
