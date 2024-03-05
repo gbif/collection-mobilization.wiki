@@ -3,6 +3,10 @@ The text here follows the task structure of each issue.
 
 - [ ] Check the homepage if available or google the institution name in the country. Check if all collections for that institution are represented in GRSciColl.
 
+  1. GBIF data publisher and GRSciColl institution are **the same**
+
+     ➡︎ Consider adding the GBIF data publisher page as a master source for the GRSciColl institution by adding its UUID. See an example [here](https://registry.gbif.org/institution/3e2c3303-f852-4ea4-9699-2134157bf6fc/master-source).  (**NOTE**: the fields _Name, Description, Code, Active, Homepage, Phone, email, Latitude, Longitude, Logo URL_ and _Physical address_ will be taken from the master record and won't be editable anymore)
+
   1. GBIF data publisher and GRSciColl institution appear as the **same organization but at different levels**
 
      ➡︎ Don't need to update unless the instituion asks[.](https://gbif.slack.com/archives/C03A5HAS716/p1648709393672099?thread_ts=1648709313.537889&cid=C03A5HAS716)
