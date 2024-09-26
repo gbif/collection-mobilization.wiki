@@ -27,7 +27,7 @@ The text here follows the task structure of each issue.
 
      ➡︎ Use "⠇More → Convert to collection" and assign it to the hosting insitution by editing collection information[.](https://gbif.slack.com/archives/C03A5HAS716/p1649405857756759)
 
-- [ ] Add missing collections/information to the institution on GRSciColl directly in the registry. If some collections are digitized, put the information in the GRSciColl `Notes` field[.](https://gbif.slack.com/archives/C03A5HAS716/p1649835832649169?thread_ts=1649835283.052209&cid=C03A5HAS716). **NOTE**: Look also for the combination of the words '_collection _+ '_institution name_' in Google Scholar. Those digitised are often published.
+- [ ] Add missing collections/information to the institution on GRSciColl directly in the registry. If some collections are digitized, put the information in the GRSciColl `Notes` field[.](https://gbif.slack.com/archives/C03A5HAS716/p1649835832649169?thread_ts=1649835283.052209&cid=C03A5HAS716). **HINT 1**: Look also for the combination of the words '_collection _+ '_institution name_' in Google Scholar. Those digitised are often published. **HINT 2**: Check also the the corresponding IH entry. In the *Collections Summary* tab there is sometimes an additional info on associated institutions such as botanical gardens. In the tab *Staff*, one may find emails of additional contacts.
 
   6. Collection datasets from different GBIF data publishers under an GRSciColl institution
 
